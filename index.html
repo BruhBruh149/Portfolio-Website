@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Haikal Ibrahim Faturrahman — Frontend & Web Developer | UI/UX Designer Portfolio">
+  <title>Haikal Ibrahim Faturrahman | Frontend & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="radar-sweep"></div>
+      <span class="preloader-text">Initializing Flight Systems</span>
+      <div class="altitude-bar">
+        <div class="altitude-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✈</span>
+        <span class="logo-text">H<span class="logo-dot">.</span>IF</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="stars"></div>
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      <div class="runway-lines"></div>
+      <svg class="hero-plane" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 30 L60 30 L70 20 L90 20 L95 30 L190 30 L185 35 L95 35 L90 45 L70 45 L60 35 L10 35 Z" fill="currentColor" opacity="0.15"/>
+        <circle cx="100" cy="30" r="3" fill="currentColor" opacity="0.3"/>
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Ready for Takeoff
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Haikal Ibrahim</span>
+        <br>Faturrahman
+      </h1>
+      <p class="hero-subtitle">
+        Informatics Student at <strong>Multimedia Nusantara University</strong> —
+        building responsive web interfaces through <strong>Frontend Development</strong> and
+        <strong>Web Development</strong>, with a strong foundation in <strong>UI/UX Design</strong>
+        and <strong>Data Modelling</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-value" data-count="3">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">UI/UX Projects</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-value" data-count="4">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Certificates</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-value" data-count="3">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <div class="altitude-panel">
+      <span class="alt-label">ALT</span>
+      <span class="alt-value" id="altValue">35,000</span>
+      <span class="alt-unit">ft</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// About Me</span>
+        <h2 class="section-title">Navigating the Digital Sky</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-avatar">
+              <img src="images/Profile Picture.png" alt="Haikal Ibrahim Faturrahman" class="avatar-photo">
+              <div class="avatar-ring"></div>
+            </div>
+            <div class="about-location">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Tangerang, Banten, Indonesia
+            </div>
+          </div>
+          <div class="flight-path">
+            <svg viewBox="0 0 300 100" preserveAspectRatio="none">
+              <path d="M0,80 Q75,20 150,50 T300,30" stroke="url(#pathGrad)" stroke-width="2" fill="none" stroke-dasharray="8 4"/>
+              <defs>
+                <linearGradient id="pathGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#4a9eff" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#4a9eff"/>
+                  <stop offset="100%" stop-color="#f0c674"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>Hello! I'm Haikal — or just <span class="highlight">H</span> for short.</h3>
+          <p>
+            I'm an undergraduate Informatics student at Multimedia Nusantara University,
+            with a primary focus on <strong>frontend development</strong> and <strong>web development</strong>.
+            I also apply UI/UX Design principles to build interfaces that are both functional and intuitive.
+            I believe that practical, hands-on experience is the best way to learn about anything.
+          </p>
+          <p>
+            Beyond tech, I have a deep fascination with the world of aviation — the precision,
+            the systems, the journey from ground to sky. That same mindset drives how I approach
+            development: structured, purposeful, and always aiming higher.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <strong>Frontend Development</strong>
+                <span>Responsive layouts, animations & interactivity</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">💻</div>
+              <div>
+                <strong>Web Development</strong>
+                <span>Building functional, structured web experiences</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🎨</div>
+              <div>
+                <strong>UI/UX Design</strong>
+                <span>User-centered interfaces & prototypes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Featured Projects</span>
+        <h2 class="section-title">Design & Development Works</h2>
+        <p class="section-desc">UI/UX design projects and web development builds</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project: Class Room Concept -->
+        <a href="https://www.figma.com/proto/p62lsXWkwwtkTjUUqolZ8o/Class-Room?node-id=4-82&starting-point-node-id=4%3A85&t=nezFpP0EvPx7cDmV-1" target="_blank" rel="noopener" class="project-card" data-tilt>
+          <div class="project-preview project-preview-1">
+            <img src="images/Classroom.png" alt="Class Room Concept" class="project-image">
+            <div class="project-overlay">
+              <span class="project-type">UI/UX Design</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Wireframing</span>
+              <span class="tag">Prototyping</span>
+            </div>
+            <h3 class="project-title">Class Room Concept</h3>
+            <p class="project-desc">
+              Designed a conceptual education application that focus on clean navigation, structured information hierarchy, and intuitive user flow to ensure a seamless self-study experience.
+            </p>
+            <div class="project-meta">
+              <span class="project-year">2022</span>
+              <span class="project-role">Application Designer</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project: Daily Muslim Redesign -->
+        <a href="https://www.figma.com/design/R3j25b6GtAG3HjKzoqVYAt/Daily-Muslim?node-id=0-1&p=f&t=j99Dkx2HhL6BU7BL-0" target="_blank" rel="noopener" class="project-card" data-tilt>
+          <div class="project-preview project-preview-2">
+            <img src="images/Daily Muslim.png" alt="Daily Muslim Redesign" class="project-image">
+            <div class="project-overlay">
+              <span class="project-type">UI/UX Design</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">User Flow</span>
+              <span class="tag">Mobile UI</span>
+            </div>
+            <h3 class="project-title">Daily Muslim Redesign</h3>
+            <p class="project-desc">
+              Redesign a a known aplication UI/UX to emphasize streamlined navigation, well-organized content layers, and effortless user interactions.
+            </p>
+            <div class="project-meta">
+              <span class="project-year">2022</span>
+              <span class="project-role">Application Designer</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project: My UMN Redesign -->
+        <a href="https://www.figma.com/proto/M1KvYiQFkZBZu08jWlBUU8/ReDesign-MyUMN?node-id=0-1&t=c3FgkaqKvBR9SQeN-1" target="_blank" rel="noopener" class="project-card" data-tilt>
+          <div class="project-preview project-preview-3">
+            <img src="images/My UMN.png" alt="My UMN Website Redesign Concept" class="project-image">
+            <div class="project-overlay">
+              <span class="project-type">UI/UX Concept</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Redesign</span>
+              <span class="tag">Web Design</span>
+            </div>
+            <h3 class="project-title">My UMN Website Redesign Concept</h3>
+            <p class="project-desc">
+              A redesign concept for the My UMN student portal at Universitas Multimedia Nusantara,
+              improving layout clarity, navigation structure, and overall user experience for students.
+            </p>
+            <div class="project-meta">
+              <span class="project-year">2026</span>
+              <span class="project-role">UI/UX Designer</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Technical Skills</span>
+        <h2 class="section-title">Flight Instruments</h2>
+        <p class="section-desc">Technologies and tools I work with</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Frontend Development</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <div class="skill-tools">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Web Development</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <div class="skill-tools">
+            <span>DOM Manipulation</span><span>Animations</span><span>Git</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">UI/UX Design</span>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <div class="skill-tools">
+            <span>Figma</span><span>Wireframing</span><span>Prototyping</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Data Modelling</span>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <div class="skill-tools">
+            <span>SQL</span><span>ER Diagrams</span><span>openGauss</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">Python</span>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <div class="skill-tools">
+            <span>Data Structures</span><span>OOP</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-name">HCIA-AI (Machine Learning)</span>
+            <span class="skill-percent">40%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-width="40"></div></div>
+          <div class="skill-tools">
+            <span>Deep Learning</span><span>AI Fundamentals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Work Experience</span>
+        <h2 class="section-title">Flight Log</h2>
+        <p class="section-desc">Professional roles beyond design & development projects</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">Jun 2024 — Jun 2025</span>
+            <span class="timeline-badge">Administration</span>
+            <h3>Secretary</h3>
+            <h4>J-Cafe (Japanese Culture and Animation Forte)</h4>
+            <p class="timeline-location">Tangerang, Banten, Indonesia</p>
+            <ul>
+              <li>Managed administrative operations and organizational documentation</li>
+              <li>Coordinated events and member engagement activities</li>
+              <li>Streamlined internal communication and workflow processes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">Feb 2023 — May 2023</span>
+            <span class="timeline-badge">Marketing</span>
+            <h3>Content Strategist</h3>
+            <h4>Lifestyle Property</h4>
+            <p class="timeline-location">Indonesia</p>
+            <ul>
+              <li>Developed content strategies for lifestyle property brand</li>
+              <li>Created engaging visual narratives across digital platforms</li>
+              <li>Planned and executed marketing content calendars</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-date">Sep 2022 — Nov 2022</span>
+            <span class="timeline-badge">UI/UX Design</span>
+            <h3>Application Designer</h3>
+            <h4>INAMART (PT. Inamart Sukses Jaya)</h4>
+            <p class="timeline-location">Indonesia</p>
+            <ul>
+              <li>Redesign a customer platform while simultaneously developing a new application design from the ground up</li>
+              <li>Created wireframes and interactive prototypes</li>
+              <li>Collaborated on UX flows for training & education modules</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Licenses & Certificates</span>
+        <h2 class="section-title">Clearance Badges</h2>
+        <p class="section-desc">Certifications and achievements earned along the way</p>
+      </div>
+
+      <div class="cert-grid">
+        <a href="https://drive.google.com/file/d/1lYB75TDy8N-IZsjWpw3vLEN9146MBZSm/view" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-icon">🗄️</div>
+          <div class="cert-info">
+            <h3>HCIA-openGauss V1.0</h3>
+            <span class="cert-issuer">Huawei</span>
+            <span class="cert-year">Jul 2025</span>
+          </div>
+          <svg class="cert-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://sololearn.com/certificates/CC-CVUZCRUF" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-icon">🐍</div>
+          <div class="cert-info">
+            <h3>Python Intermediate</h3>
+            <span class="cert-issuer">Sololearn</span>
+            <span class="cert-year">Jun 2025</span>
+          </div>
+          <svg class="cert-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://drive.google.com/file/d/1uzlK4PpIyBiqdeyBoKIo1QAPoRIANf9g/view" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-icon">🤖</div>
+          <div class="cert-info">
+            <h3>HCIA-AI V3.5 Course</h3>
+            <span class="cert-issuer">Huawei</span>
+            <span class="cert-year">May 2025</span>
+          </div>
+          <svg class="cert-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://sololearn.com/certificates/CC-ZYWJAWYN" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-icon">📘</div>
+          <div class="cert-info">
+            <h3>Introduction to Python</h3>
+            <span class="cert-issuer">Sololearn</span>
+            <span class="cert-year">Feb 2025</span>
+          </div>
+          <svg class="cert-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Get In Touch</span>
+        <h2 class="section-title">Request Clearance to Connect</h2>
+        <p class="section-desc">Open for collaborations, projects, or just a friendly chat</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <a href="mailto:haikalibrahim1409@gmail.com" class="contact-card">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">haikalibrahim1409@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="tel:+6281292791810" class="contact-card">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+62 812-9279-1810</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/haikal-ibrahim-faturrahman-88069024b/" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 114.126 0 2.063 2.063 0 01-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Haikal Ibrahim Faturrahman</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/BruhBruh149" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.395-.135-.345-.72-1.395-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">BruhBruh149</span>
+            </div>
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">✈</span>
+        <span>H. IF</span>
+      </div>
+      <p class="footer-text">
+        Designed & built by Haikal Ibrahim Faturrahman
+      </p>
+      <p class="footer-copy">&copy; 2026 Haikal Ibrahim Faturrahman. All rights reserved.</p>
+    </div>
+    <div class="footer-runway"></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

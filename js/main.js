@@ -61,7 +61,7 @@ function initMobileNav() {
 
 function initScrollReveal() {
   const elements = document.querySelectorAll(
-    '.section-header, .about-grid > *, .project-card, .skill-card, .timeline-item, .cert-card, .contact-card, .contact-form'
+    '.section-header, .about-grid > *, .project-card, .skill-card, .timeline-item, .resume-card, .cert-card, .contact-card, .contact-form'
   );
 
   elements.forEach((el) => el.classList.add('reveal'));

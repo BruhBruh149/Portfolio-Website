@@ -1254,6 +1254,73 @@ img { max-width: 100%; display: block; }
   font-size: 0.8rem;
 }
 
+/* ── Resume ── */
+.resume {
+  background: var(--navy-950);
+}
+
+.resume-card {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 36px;
+  background: var(--navy-800);
+  border: 1px solid var(--navy-600);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition);
+}
+
+.resume-card:hover {
+  border-color: rgba(74, 158, 255, 0.35);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow);
+}
+
+.resume-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  background: rgba(74, 158, 255, 0.1);
+  border: 1px solid rgba(74, 158, 255, 0.2);
+  border-radius: var(--radius-md);
+  color: var(--sky-400);
+}
+
+.resume-content h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.resume-content p {
+  color: var(--gray-300);
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.resume-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--sky-400);
+  transition: gap var(--transition);
+}
+
+.resume-card:hover .resume-action {
+  gap: 10px;
+}
+
 /* ── Certifications ── */
 .certifications {
   background: var(--navy-900);
@@ -1555,6 +1622,12 @@ img { max-width: 100%; display: block; }
 
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+
+  .resume-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 28px 24px;
   }
 
   .section { padding: 72px 0; }

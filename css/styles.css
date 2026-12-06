@@ -1539,8 +1539,8 @@ img { max-width: 100%; display: block; }
 .contact-card {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 14px;
+  justify-content: flex-start;
+  gap: 16px;
   padding: 16px 20px;
   border-radius: var(--radius-md);
   transition: transform 0.22s var(--ease-out), border-color 0.22s ease, background 0.22s ease;
@@ -1555,6 +1555,7 @@ img { max-width: 100%; display: block; }
 }
 
 .copy-btn {
+  margin-left: auto;
   border: 1px solid var(--glass-border);
   background: rgba(255, 255, 255, 0.04);
   color: var(--text-secondary);

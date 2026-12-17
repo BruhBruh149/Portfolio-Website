@@ -350,6 +350,21 @@ img { max-width: 100%; display: block; }
   -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 25%, transparent 78%);
 }
 
+.chart-bearings {
+  position: absolute;
+  inset: calc(var(--nav-height) + 18px) 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1140px;
+  margin: 0 auto;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  color: rgba(123, 139, 161, 0.42);
+  pointer-events: none;
+}
+
 .hero-route-svg {
   position: absolute;
   inset: 0;
@@ -361,6 +376,12 @@ img { max-width: 100%; display: block; }
 .route-line {
   stroke: rgba(255, 255, 255, 0.07);
   stroke-width: 1;
+}
+
+.route-secondary {
+  stroke: rgba(212, 167, 44, 0.14);
+  stroke-width: 1;
+  stroke-dasharray: 3 8;
 }
 
 .route-dash {
@@ -517,6 +538,42 @@ img { max-width: 100%; display: block; }
   margin: 18px 0;
 }
 
+.profile-route-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 11px;
+  margin-bottom: 14px;
+  background: rgba(11, 17, 28, 0.52);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent-muted);
+}
+
+.route-bar-track {
+  position: relative;
+  flex: 1;
+  height: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.route-bar-line {
+  width: 100%;
+  border-top: 1px dashed rgba(125, 211, 252, 0.35);
+}
+
+.route-bar-plane {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(90deg);
+  color: var(--accent-gold);
+}
+
 .profile-specs {
   display: grid;
   gap: 12px;
@@ -661,6 +718,39 @@ img { max-width: 100%; display: block; }
 
 .about-narrative strong { color: var(--text-primary); }
 
+.aviation-ethos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.ethos-item {
+  background: rgba(11, 17, 28, 0.42);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 13px;
+}
+
+.ethos-item .mono-meta {
+  color: var(--accent-muted);
+  margin-bottom: 4px;
+}
+
+.ethos-item strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.ethos-item span:last-child {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
 .about-meta-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -784,6 +874,23 @@ img { max-width: 100%; display: block; }
   overflow: hidden;
   cursor: pointer;
   transition: transform 0.28s var(--ease-out), border-color 0.25s ease, background 0.25s ease, box-shadow 0.28s ease;
+}
+
+.project-card.project-spotlight {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.project-spotlight .spotlight-preview {
+  height: 100%;
+  min-height: 290px;
+  border-bottom: none;
+  border-right: 1px solid var(--glass-border);
+}
+
+.spotlight-preview .project-image {
+  object-position: top center;
 }
 
 .project-card.is-hidden { display: none; }
@@ -1265,6 +1372,16 @@ img { max-width: 100%; display: block; }
   background: var(--accent);
   border-color: var(--bg-base);
   box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18);
+}
+
+.active-marker .marker-plane {
+  width: 22px;
+  height: 22px;
+  margin-left: -4px;
+  color: var(--bg-base);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .timeline-content {
@@ -1916,9 +2033,26 @@ img { max-width: 100%; display: block; }
 
 /* ── Footer ── */
 .footer {
+  position: relative;
   background: #080d16;
-  padding: 44px 0 28px;
+  padding: 44px 0 32px;
   border-top: 1px solid var(--glass-border);
+}
+
+.footer-runway {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-gold) 0px,
+    var(--accent-gold) 22px,
+    transparent 22px,
+    transparent 46px
+  );
+  opacity: 0.32;
 }
 
 .footer-grid {
@@ -2057,6 +2191,19 @@ img { max-width: 100%; display: block; }
     gap: 24px;
   }
 
+  .project-card.project-spotlight {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .project-spotlight .spotlight-preview {
+    min-height: 0;
+    height: 215px;
+    border-right: none;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
   .section-header-split {
     flex-direction: column;
     align-items: flex-start;
@@ -2094,9 +2241,11 @@ img { max-width: 100%; display: block; }
 @media (max-width: 640px) {
   .skills-grid,
   .cert-grid,
-  .about-meta-grid {
+  .about-meta-grid,
+  .aviation-ethos {
     grid-template-columns: 1fr;
   }
+  .chart-bearings { display: none; }
 
   .section { padding: 64px 0; }
   .hero { padding: calc(var(--nav-height) + 40px) 0 52px; }

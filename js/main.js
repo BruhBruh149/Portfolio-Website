@@ -19,6 +19,8 @@ const translations = {
     'dossier.role': 'Data Analyst · Web Developer',
     'dossier.focusLabel': 'Core Focus',
     'dossier.sector': 'Transport & Aviation BI',
+    'dossier.aviationLabel': 'Aviation Interest',
+    'dossier.aviationVal': 'Boeing & Airbus · Simmer Since 2020',
     'dossier.assignLabel': 'Assignment',
     'dossier.stackLabel': 'Primary Stack',
 
@@ -35,7 +37,13 @@ const translations = {
     'about.p1':
       'I am an Informatics undergraduate at <strong>Universitas Multimedia Nusantara</strong>, currently working as a <strong>Data Analyst Intern at Badan Kebijakan Transportasi</strong> (Sep 2026 – Jan 2027). My work spans end-to-end ELT pipelines, Star Schema warehousing, machine learning, frontend web development, and UI/UX design.',
     'about.p2':
-      'Alongside software and data, I have a strong interest in the <strong>aviation sector</strong> — from fleet operating economics and water-aerodrome operations to structured cockpit workflows. That perspective shapes how I build: clear information hierarchy, verifiable metrics, and minimal clutter.',
+      'Beyond software and data, I am a dedicated <strong>commercial aviation enthusiast and flight simmer since 2020</strong> with a deep appreciation for <strong>Boeing and Airbus</strong> aircraft, from glass-cockpit avionics, FMC/MCDU flight planning, and airline route economics to utility turboprop and seaplane modeling. That commercial flight-deck discipline shapes every data pipeline and interface I build.',
+    'about.e1Title': 'Boeing & Airbus Systems',
+    'about.e1Desc': 'Glass-cockpit clarity, SOPs & structured workflows',
+    'about.e2Title': 'Commercial & Fleet BI',
+    'about.e2Desc': 'Airline economics, CASK, TOC & route modeling',
+    'about.e3Title': 'Flight Simmer Since 2020',
+    'about.e3Desc': 'IFR charts, flight planning & aviation enthusiast',
     'about.eduLabel': 'Education',
     'about.eduSub': 'Informatics Engineering',
     'about.curLabel': 'Current Role',
@@ -55,8 +63,10 @@ const translations = {
     'projects.title': 'Data Analytics, ML & Design Projects',
     'projects.filterAll': 'All Works',
     'projects.filterData': 'Data & ML',
+    'projects.filterWeb': 'Web & AI',
     'projects.filterDesign': 'UI/UX Design',
     'projects.typeData': 'Decision Support',
+    'projects.typeWeb': 'AI Web App · Live Release',
     'projects.typeAviation': 'Aviation Analytics',
     'projects.typeML': 'Machine Learning',
     'projects.typeUI': 'UI/UX Concept',
@@ -68,6 +78,9 @@ const translations = {
     'projects.readCase': 'Case Study →',
     'projects.archiveTag': 'Earlier Works · Archive',
 
+    'projects.animaTitle': 'AnimaStudio AI — Animation & Prompt Studio',
+    'projects.animaDesc':
+      'Full-stack creative AI studio & PWA optimizing scene-by-scene animation storyboards, Character Vault consistency, TTS voiceover previews, multi-format exports (.srt/.md/.json), and prompts for Google AI Studio (Veo 2, Imagen 3 & Gemini).',
     'projects.nataruTitle': 'NATARU Multimodal Transportation Analytics',
     'projects.nataruDesc':
       'End-to-end ELT pipeline, Star Schema warehouse (MySQL/SQLite & Parquet), Indonesian NLP/ABSA, and 9-tab Streamlit dashboard + FastAPI service analyzing 10,187 responses across 6 transport modes.',
@@ -183,6 +196,8 @@ const translations = {
     'dossier.role': 'Data Analyst · Web Developer',
     'dossier.focusLabel': 'Fokus Utama',
     'dossier.sector': 'BI Transportasi & Aviasi',
+    'dossier.aviationLabel': 'Minat Aviasi',
+    'dossier.aviationVal': 'Boeing & Airbus · Simmer sejak 2020',
     'dossier.assignLabel': 'Penugasan',
     'dossier.stackLabel': 'Stack Utama',
 
@@ -199,7 +214,13 @@ const translations = {
     'about.p1':
       'Saya adalah mahasiswa sarjana Informatika di <strong>Universitas Multimedia Nusantara</strong> yang saat ini menjalankan peran sebagai <strong>Magang Data Analyst di Badan Kebijakan Transportasi</strong> (Sep 2026 – Jan 2027). Pekerjaan saya mencakup pipeline ELT end-to-end, data warehouse Star Schema, machine learning, pengembangan web frontend, dan desain UI/UX.',
     'about.p2':
-      'Di samping perangkat lunak dan data, saya memiliki minat kuat pada <strong>sektor aviasi</strong> — mulai dari ekonomi operasi armada dan operasional water aerodrome hingga alur kerja kokpit yang terstruktur. Sudut pandang tersebut membentuk cara saya membangun sistem: hierarki informasi yang jelas, metrik terverifikasi, dan tanpa distraksi visual.',
+      'Di luar perangkat lunak dan data, saya adalah seorang <strong>antusias penerbangan komersial sekaligus flight simmer sejak 2020</strong> yang mengagumi pesawat <strong>Boeing dan Airbus</strong>, mulai dari avionik glass-cockpit, perencanaan penerbangan FMC/MCDU, dan ekonomi rute maskapai hingga pemodelan turboprop dan seaplane. Ketelitian operasi penerbangan komersial inilah yang membentuk setiap pipeline data dan antarmuka yang saya bangun.',
+    'about.e1Title': 'Sistem Boeing & Airbus',
+    'about.e1Desc': 'Kejelasan glass-cockpit, SOP & alur kerja terstruktur',
+    'about.e2Title': 'BI Komersial & Armada',
+    'about.e2Desc': 'Ekonomi maskapai, CASK, TOC & pemodelan rute',
+    'about.e3Title': 'Flight Simmer sejak 2020',
+    'about.e3Desc': 'Chart IFR, perencanaan terbang & antusias aviasi',
     'about.eduLabel': 'Pendidikan',
     'about.eduSub': 'Teknik Informatika',
     'about.curLabel': 'Peran Saat Ini',
@@ -219,8 +240,10 @@ const translations = {
     'projects.title': 'Proyek Analisis Data, ML & Desain',
     'projects.filterAll': 'Semua Karya',
     'projects.filterData': 'Data & ML',
+    'projects.filterWeb': 'Web & AI',
     'projects.filterDesign': 'Desain UI/UX',
     'projects.typeData': 'Sistem Pendukung Keputusan',
+    'projects.typeWeb': 'Aplikasi Web AI · Rilis Live',
     'projects.typeAviation': 'Analitik Aviasi',
     'projects.typeML': 'Machine Learning',
     'projects.typeUI': 'Konsep UI/UX',
@@ -232,6 +255,9 @@ const translations = {
     'projects.readCase': 'Studi Kasus →',
     'projects.archiveTag': 'Karya Terdahulu · Arsip',
 
+    'projects.animaTitle': 'AnimaStudio AI — Studio Storyboard & Prompt Animasi',
+    'projects.animaDesc':
+      'Studio web AI & PWA full-stack untuk merancang storyboard animasi scene-by-scene, konsistensi tokoh (Character Vault), pratinjau suara TTS, ekspor multi-format (.srt/.md/.json), dan prompt Google AI Studio (Veo 2, Imagen 3 & Gemini).',
     'projects.nataruTitle': 'Analitik Transportasi Multimoda NATARU',
     'projects.nataruDesc':
       'Pipeline ELT end-to-end, gudang data Star Schema (MySQL/SQLite & Parquet), NLP/ABSA Bahasa Indonesia, dan dashboard Streamlit 9-tab + layanan FastAPI terhadap 10.187 responden lintas 6 moda transportasi.',
@@ -329,6 +355,49 @@ const translations = {
 };
 
 const caseStudies = {
+  animastudio: {
+    link: 'https://anima-studio-six.vercel.app',
+    image: 'Images/AnimaStudio.png',
+    tags: ['Node.js', 'Express', 'JavaScript', 'PWA', 'Google Veo 2 / Imagen 3', 'Gemini Multimodal', 'Helmet'],
+    en: {
+      meta: 'AI WEB APPLICATION · DEC 2026',
+      title: 'AnimaStudio AI — Animation & Prompt Studio',
+      linkLabel: 'Open Live Web App',
+      metrics: [
+        { label: 'Animation Styles', value: '12+ Presets & Custom' },
+        { label: 'Scene Pacing', value: 'Up to 12 Scenes' },
+        { label: 'AI Video Engines', value: 'Veo 2 · Runway · Luma · MJ' },
+        { label: 'Export Formats', value: '.md · .txt · .srt · .json' },
+      ],
+      context:
+        'Built an interactive creative AI studio web application and installable PWA designed for content creators, animators, and visual directors to generate structured scene-by-scene storyboards and cinematic prompts optimized for Google AI Studio (Veo 2, Imagen 3, and Gemini Multimodal).',
+      approach: [
+        'Engineered an Ultra-Short Prompt Expander that expands 1–3 word ideas into a 5-act cinematic arc with camera movement, lighting direction, and 4K 60fps English Veo 2 prompts.',
+        'Implemented Character Vault and Environment Lock to preserve character faces, outfits, and world atmosphere across all scenes, plus a built-in Smart Fallback Engine.',
+        'Added AI Scene Visualizer previews, browser TTS voiceover playback, multi-engine syntax conversion (Veo 2, Runway Gen-3 Alpha, Luma Dream Machine, Midjourney v6.1), and .srt subtitle export.',
+        'Secured the Express backend with Helmet security headers, express-rate-limit, server-side .env API key isolation, and single-device UUID key locking.',
+      ],
+    },
+    id: {
+      meta: 'APLIKASI WEB AI · DES 2026',
+      title: 'AnimaStudio AI — Studio Storyboard & Prompt Animasi',
+      linkLabel: 'Buka Aplikasi Live',
+      metrics: [
+        { label: 'Gaya Animasi', value: '12+ Preset & Kustom' },
+        { label: 'Struktur Adegan', value: 'Hingga 12 Scene' },
+        { label: 'Konverter Video AI', value: 'Veo 2 · Runway · Luma · MJ' },
+        { label: 'Format Ekspor', value: '.md · .txt · .srt · .json' },
+      ],
+      context:
+        'Membangun aplikasi web studio kreatif AI interaktif dan PWA yang dapat diinstal untuk membantu kreator konten, animator, serta sutradara visual menyusun storyboard scene-by-scene dan prompt sinematik siap pakai bagi Google AI Studio (Veo 2, Imagen 3, dan Gemini Multimodal).',
+      approach: [
+        'Merancang Ultra-Short Prompt Expander yang mengembangkan ide 1–3 kata menjadi alur sinematik 5 babak lengkap dengan arahan kamera, pencahayaan, dan prompt bahasa Inggris Veo 2 4K 60fps.',
+        'Menghadirkan Character Vault dan Environment Lock untuk menjaga konsistensi wajah, kostum, serta latar di seluruh adegan, didukung Smart Fallback Engine bawaan.',
+        'Melengkapi studio dengan AI Scene Visualizer, pemutar suara TTS di browser, konverter sintaks multi-mesin (Veo 2, Runway Gen-3 Alpha, Luma Dream Machine, Midjourney v6.1), serta ekspor subtitle .srt.',
+        'Mengamankan backend Express dengan header Helmet, express-rate-limit, isolasi API key di server .env, dan penguncian lisensi satu perangkat (Device UUID binding).',
+      ],
+    },
+  },
   nataru: {
     link: 'https://github.com/BruhBruh149/PROJECT-ANALISIS-DATA-NATARU',
     image: '',
@@ -655,7 +724,7 @@ function initScrollProgress() {
       bar.style.width = `${ratio * 100}%`;
     }
     if (hudAlt) {
-      const alt = Math.round(5000 + ratio * 30000);
+      const alt = Math.round(5000 + ratio * 33000);
       hudAlt.textContent = alt.toLocaleString('en-US');
     }
   };

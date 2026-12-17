@@ -66,7 +66,7 @@ const translations = {
     'projects.filterWeb': 'Web & AI',
     'projects.filterDesign': 'UI/UX Design',
     'projects.typeData': 'Decision Support',
-    'projects.typeWeb': 'AI Web App · Live Release',
+    'projects.typeWeb': 'Side Project · AI Web App',
     'projects.typeAviation': 'Aviation Analytics',
     'projects.typeML': 'Machine Learning',
     'projects.typeUI': 'UI/UX Concept',
@@ -80,7 +80,8 @@ const translations = {
 
     'projects.animaTitle': 'AnimaStudio AI — Animation & Prompt Studio',
     'projects.animaDesc':
-      'Full-stack creative AI studio & PWA optimizing scene-by-scene animation storyboards, Character Vault consistency, TTS voiceover previews, multi-format exports (.srt/.md/.json), and prompts for Google AI Studio (Veo 2, Imagen 3 & Gemini).',
+      'Independent side project — a full-stack creative AI studio & PWA optimizing scene-by-scene animation storyboards, Character Vault consistency, TTS voiceover previews, multi-format exports (.srt/.md/.json), and prompts for Google AI Studio (Veo 2, Imagen 3 & Gemini).',
+    'projects.animaNote': 'Note: The live web application is currently available in Indonesian only.',
     'projects.nataruTitle': 'NATARU Multimodal Transportation Analytics',
     'projects.nataruDesc':
       'End-to-end ELT pipeline, Star Schema warehouse (MySQL/SQLite & Parquet), Indonesian NLP/ABSA, and 9-tab Streamlit dashboard + FastAPI service analyzing 10,187 responses across 6 transport modes.',
@@ -243,7 +244,7 @@ const translations = {
     'projects.filterWeb': 'Web & AI',
     'projects.filterDesign': 'Desain UI/UX',
     'projects.typeData': 'Sistem Pendukung Keputusan',
-    'projects.typeWeb': 'Aplikasi Web AI · Rilis Live',
+    'projects.typeWeb': 'Side Project · Aplikasi Web AI',
     'projects.typeAviation': 'Analitik Aviasi',
     'projects.typeML': 'Machine Learning',
     'projects.typeUI': 'Konsep UI/UX',
@@ -257,7 +258,8 @@ const translations = {
 
     'projects.animaTitle': 'AnimaStudio AI — Studio Storyboard & Prompt Animasi',
     'projects.animaDesc':
-      'Studio web AI & PWA full-stack untuk merancang storyboard animasi scene-by-scene, konsistensi tokoh (Character Vault), pratinjau suara TTS, ekspor multi-format (.srt/.md/.json), dan prompt Google AI Studio (Veo 2, Imagen 3 & Gemini).',
+      'Side project independen — studio web AI & PWA full-stack untuk merancang storyboard animasi scene-by-scene, konsistensi tokoh (Character Vault), pratinjau suara TTS, ekspor multi-format (.srt/.md/.json), dan prompt Google AI Studio (Veo 2, Imagen 3 & Gemini).',
+    'projects.animaNote': 'Catatan: Antarmuka web live saat ini hanya tersedia dalam Bahasa Indonesia.',
     'projects.nataruTitle': 'Analitik Transportasi Multimoda NATARU',
     'projects.nataruDesc':
       'Pipeline ELT end-to-end, gudang data Star Schema (MySQL/SQLite & Parquet), NLP/ABSA Bahasa Indonesia, dan dashboard Streamlit 9-tab + layanan FastAPI terhadap 10.187 responden lintas 6 moda transportasi.',
@@ -360,7 +362,7 @@ const caseStudies = {
     image: 'Images/AnimaStudio.png',
     tags: ['Node.js', 'Express', 'JavaScript', 'PWA', 'Google Veo 2 / Imagen 3', 'Gemini Multimodal', 'Helmet'],
     en: {
-      meta: 'AI WEB APPLICATION · DEC 2026',
+      meta: 'SIDE PROJECT · AI WEB APP · DEC 2026',
       title: 'AnimaStudio AI — Animation & Prompt Studio',
       linkLabel: 'Open Live Web App',
       metrics: [
@@ -370,7 +372,7 @@ const caseStudies = {
         { label: 'Export Formats', value: '.md · .txt · .srt · .json' },
       ],
       context:
-        'Built an interactive creative AI studio web application and installable PWA designed for content creators, animators, and visual directors to generate structured scene-by-scene storyboards and cinematic prompts optimized for Google AI Studio (Veo 2, Imagen 3, and Gemini Multimodal).',
+        'Built as an independent side project — an interactive creative AI studio web application and installable PWA designed for content creators, animators, and visual directors to generate structured scene-by-scene storyboards and cinematic prompts optimized for Google AI Studio (Veo 2, Imagen 3, and Gemini Multimodal). Note: The live web interface is currently available in Indonesian only.',
       approach: [
         'Engineered an Ultra-Short Prompt Expander that expands 1–3 word ideas into a 5-act cinematic arc with camera movement, lighting direction, and 4K 60fps English Veo 2 prompts.',
         'Implemented Character Vault and Environment Lock to preserve character faces, outfits, and world atmosphere across all scenes, plus a built-in Smart Fallback Engine.',
@@ -379,7 +381,7 @@ const caseStudies = {
       ],
     },
     id: {
-      meta: 'APLIKASI WEB AI · DES 2026',
+      meta: 'SIDE PROJECT · APLIKASI WEB AI · DES 2026',
       title: 'AnimaStudio AI — Studio Storyboard & Prompt Animasi',
       linkLabel: 'Buka Aplikasi Live',
       metrics: [
@@ -389,7 +391,7 @@ const caseStudies = {
         { label: 'Format Ekspor', value: '.md · .txt · .srt · .json' },
       ],
       context:
-        'Membangun aplikasi web studio kreatif AI interaktif dan PWA yang dapat diinstal untuk membantu kreator konten, animator, serta sutradara visual menyusun storyboard scene-by-scene dan prompt sinematik siap pakai bagi Google AI Studio (Veo 2, Imagen 3, dan Gemini Multimodal).',
+        'Dikembangkan sebagai side project independen — aplikasi web studio kreatif AI interaktif dan PWA yang dapat diinstal untuk membantu kreator konten, animator, serta sutradara visual menyusun storyboard scene-by-scene dan prompt sinematik siap pakai bagi Google AI Studio (Veo 2, Imagen 3, dan Gemini Multimodal). Catatan: Antarmuka web live saat ini hanya tersedia dalam Bahasa Indonesia.',
       approach: [
         'Merancang Ultra-Short Prompt Expander yang mengembangkan ide 1–3 kata menjadi alur sinematik 5 babak lengkap dengan arahan kamera, pencahayaan, dan prompt bahasa Inggris Veo 2 4K 60fps.',
         'Menghadirkan Character Vault dan Environment Lock untuk menjaga konsistensi wajah, kostum, serta latar di seluruh adegan, didukung Smart Fallback Engine bawaan.',
@@ -715,26 +717,73 @@ function applyLanguage(lang, animate) {
 function initScrollProgress() {
   const bar = document.getElementById('flightProgressBar');
   const hudAlt = document.getElementById('hudAltitude');
-  if (!bar && !hudAlt) return;
+  const navbar = document.getElementById('navbar');
+  const heroSection = document.getElementById('home');
+  const heroBg = heroSection?.querySelector('.hero-bg');
 
-  const updateProgress = () => {
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const ratio = docHeight > 0 ? Math.min(Math.max(window.scrollY / docHeight, 0), 1) : 0;
+  let maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+  let lastAltText = '';
+  let isScrolled = false;
+  let ticking = false;
+
+  const recalcBounds = () => {
+    maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+  };
+
+  const renderFrame = () => {
+    ticking = false;
+    const y = window.scrollY;
+    const ratio = Math.min(Math.max(y / maxScroll, 0), 1);
+
     if (bar) {
-      bar.style.width = `${ratio * 100}%`;
+      bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
     }
+
     if (hudAlt) {
-      const alt = Math.round(5000 + ratio * 33000);
-      hudAlt.textContent = alt.toLocaleString('en-US');
+      const alt = Math.round((5000 + ratio * 33000) / 100) * 100;
+      const formatted = alt.toLocaleString('en-US');
+      if (formatted !== lastAltText) {
+        lastAltText = formatted;
+        hudAlt.textContent = formatted;
+      }
+    }
+
+    const nextScrolled = y > 24;
+    if (navbar && nextScrolled !== isScrolled) {
+      isScrolled = nextScrolled;
+      navbar.classList.toggle('scrolled', nextScrolled);
     }
   };
 
-  window.addEventListener('scroll', updateProgress, { passive: true });
-  updateProgress();
+  const onScroll = () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(renderFrame);
+    }
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => {
+    recalcBounds();
+    onScroll();
+  }, { passive: true });
+  window.addEventListener('load', recalcBounds, { once: true });
+
+  if (heroSection && heroBg) {
+    const heroObserver = new IntersectionObserver(
+      (entries) => {
+        heroBg.classList.toggle('is-paused', !entries[0].isIntersecting);
+      },
+      { threshold: 0 }
+    );
+    heroObserver.observe(heroSection);
+  }
+
+  recalcBounds();
+  renderFrame();
 }
 
 function initNavbar() {
-  const navbar = document.getElementById('navbar');
   const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
   const sections = document.querySelectorAll('section[id]');
   const hudWaypoint = document.getElementById('hudWaypoint');
@@ -747,13 +796,6 @@ function initNavbar() {
     certifications: 'CERT',
     contact: 'COMM',
   };
-
-  const onScroll = () => {
-    navbar?.classList.toggle('scrolled', window.scrollY > 24);
-  };
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -881,6 +923,7 @@ function initProjectFilters() {
         if (match) visibleArchive += 1;
       });
       archiveBlock?.classList.toggle('is-hidden', visibleArchive === 0);
+      window.dispatchEvent(new Event('resize'));
     });
   });
 }
